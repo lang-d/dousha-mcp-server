@@ -38,6 +38,29 @@ Works directly from GitHub (no npm account needed):
 }
 ```
 
+## CLI & Agent Skill (No MCP Setup Needed)
+
+For Claude Code, Codex, Cursor, or shell scripts, you can use `cli.js` directly with `DOUSHA_API_KEY`:
+
+```bash
+git clone https://github.com/lang-d/dousha-mcp-server.git
+cd dousha-mcp-server
+
+# List active models
+node cli.js models
+
+# Generate a video (async)
+DOUSHA_API_KEY=your-key node cli.js video create --model "<model_id>" --prompt "A cinematic drone shot over misty mountains" --seconds 5 --ratio 16:9
+
+# Poll task status
+DOUSHA_API_KEY=your-key node cli.js video get "<task_id>"
+
+# Generate an image
+DOUSHA_API_KEY=your-key node cli.js image create --model "<image_model_id>" --prompt "Minimal studio product shot"
+```
+
+Drop `SKILL.md` into your agent's skills directory so coding agents automatically know how to invoke `cli.js`.
+
 ## Notes
 
 - Requires Node.js 18+ (zero external npm dependencies).

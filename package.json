@@ -4,11 +4,14 @@
   "description": "MCP server for Dousha unified AI video & image generation API (Seedance, HappyWan, Pixverse, Topaz, Nano Banana, Seedream) — pay-as-you-go, auto-refund on failed tasks.",
   "type": "module",
   "bin": {
-    "dousha-mcp-server": "./index.js"
+    "dousha-mcp-server": "./index.js",
+    "dousha": "./cli.js"
   },
   "main": "./index.js",
   "files": [
     "index.js",
+    "cli.js",
+    "SKILL.md",
     "README.md"
   ],
   "engines": {
