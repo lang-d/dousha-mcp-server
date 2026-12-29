@@ -21,12 +21,14 @@ Zero-dependency MCP server for the [Dousha](https://doushahelp.win/pricing) unif
 
 ## Quick Setup (Claude Desktop / Cursor / MCP Clients)
 
+Works directly from GitHub (no npm account needed):
+
 ```json
 {
   "mcpServers": {
     "dousha": {
       "command": "npx",
-      "args": ["-y", "dousha-mcp-server"],
+      "args": ["-y", "github:lang-d/dousha-mcp-server"],
       "env": {
         "DOUSHA_API_KEY": "your-dousha-api-key",
         "DOUSHA_BASE_URL": "https://doushahelp.win"

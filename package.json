@@ -26,5 +26,9 @@
     "dousha"
   ],
   "license": "MIT",
-  "homepage": "https://doushahelp.win/pricing"
+  "homepage": "https://doushahelp.win/pricing",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lang-d/dousha-mcp-server.git"
+  }
 }
