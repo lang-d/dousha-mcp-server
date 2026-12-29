@@ -1,0 +1,30 @@
+{
+  "name": "dousha-mcp-server",
+  "version": "0.1.0",
+  "description": "MCP server for Dousha unified AI video & image generation API (Seedance, HappyWan, Pixverse, Topaz, Nano Banana, Seedream) — pay-as-you-go, auto-refund on failed tasks.",
+  "type": "module",
+  "bin": {
+    "dousha-mcp-server": "./index.js"
+  },
+  "main": "./index.js",
+  "files": [
+    "index.js",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai-video",
+    "seedance",
+    "happywan",
+    "pixverse",
+    "image-to-video",
+    "text-to-video",
+    "dousha"
+  ],
+  "license": "MIT",
+  "homepage": "https://doushahelp.win/pricing"
+}
