@@ -1,5 +1,7 @@
 # dousha-mcp-server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-lang-d-dousha-mcp-server-6a61378b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-lang-d-dousha-mcp-server-6a61378b)
+
 Zero-dependency MCP server for the [Dousha](https://doushahelp.win/pricing) unified AI video & image generation API (`Seedance`, `HappyWan`, `Pixverse`, `Topaz`, `Nano Banana`, `Seedream`, and more).
 
 - **Pay-as-you-go** (no monthly subscription lock-in)
